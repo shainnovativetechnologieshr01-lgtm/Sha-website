@@ -2647,5 +2647,302 @@
   }
 }
 
+/* ========================================================================== */
+/* DIP 2.0 REGISTRATION CARD RESPONSIVE RULES (SCOPED .sha-dip-*)             */
+/* ========================================================================== */
+@media screen and (max-width: 1024px) {
+  .sha-dip-reg-grid {
+    grid-template-columns: 1fr;
+    max-width: 780px;
+    gap: var(--space-6, 1.5rem);
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card {
+    padding: 1.75rem 2rem;
+  }
+
+  .sha-dip-preview-thumb {
+    width: 168px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .sha-dip-reg-grid {
+    margin-bottom: var(--space-8, 2rem);
+    gap: var(--space-5, 1.25rem);
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card,
+  .sha-dip-card {
+    padding: var(--space-6, 1.5rem);
+    border-radius: var(--radius-xl, 16px);
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card .about-udyam-grid {
+    gap: 0.9rem;
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card .about-udyam-detail-item {
+    padding-bottom: 0.9rem;
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card .about-udyam-detail-item:nth-last-child(2) {
+    padding-bottom: 0.9rem;
+    border-bottom: 1px solid var(--color-border-subtle, #F1F5F9);
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card .about-udyam-detail-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+
+  .sha-dip-preview-thumb {
+    width: 148px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .sha-dip-reg-grid > .about-udyam-card,
+  .sha-dip-card {
+    padding: var(--space-5, 1.25rem);
+  }
+
+  .sha-dip-reg-grid > .about-udyam-card .about-udyam-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sha-dip-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-3, 0.75rem);
+  }
+
+  .sha-dip-identity {
+    flex: none;
+    width: 100%;
+  }
+
+  .sha-dip-reg-num {
+    font-size: 1.075rem;
+  }
+
+  .sha-dip-meta-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3, 0.75rem);
+  }
+
+  .sha-dip-programme-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.7rem 0.85rem;
+  }
+
+  .sha-dip-preview-panel {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .sha-dip-preview-thumb {
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .sha-dip-preview-side {
+    width: 100%;
+    align-items: center;
+  }
+
+  .sha-dip-preview-meta {
+    align-items: center;
+  }
+
+  .sha-dip-btn-primary {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .sha-dip-action-note {
+    text-align: center;
+  }
+}
+
+/* ========================================================================== */
+/* SKIN AWARD 2026 — CINEMATIC SHOWCASE RESPONSIVE RULES (.sha-cine-*)        */
+/* ========================================================================== */
+@media screen and (max-width: 1024px) {
+  .sha-cine-hero {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2.5rem;
+    min-height: 500px;
+  }
+
+  .sha-cine-trophy-stage {
+    min-height: 460px;
+  }
+
+  .sha-cine-trophy-img {
+    height: 440px;
+  }
+
+  .sha-cine-spotlight-beam {
+    width: 340px;
+    height: 520px;
+  }
+
+  .sha-cine-credential {
+    grid-template-columns: minmax(250px, 340px) minmax(0, 1fr);
+    column-gap: 2rem;
+  }
+
+  .sha-cine-cert-wrap {
+    max-width: 340px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .sha-cine-section {
+    padding: 4.5rem 0 2.5rem;
+  }
+
+  .sha-cine-watermark {
+    top: 1.25rem;
+    font-size: clamp(6rem, 26vw, 10rem);
+  }
+
+  .sha-cine-hero {
+    grid-template-columns: 1fr;
+    gap: 2.75rem;
+    min-height: 0;
+  }
+
+  .sha-cine-lead {
+    margin-bottom: 2rem;
+  }
+
+  .sha-cine-trophy-stage {
+    min-height: 0;
+    padding-bottom: 0.75rem;
+  }
+
+  .sha-cine-trophy-img {
+    height: 420px;
+  }
+
+  .sha-cine-spotlight-beam {
+    top: -40px;
+    width: 320px;
+    height: 460px;
+  }
+
+  .sha-cine-horizon {
+    margin: 1.75rem 0 1.5rem;
+  }
+
+  .sha-cine-credential {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "head"
+      "cert"
+      "action";
+    justify-items: center;
+    row-gap: 0.9rem;
+    text-align: center;
+  }
+
+  .sha-cine-credential-head,
+  .sha-cine-action {
+    align-self: center;
+    align-items: center;
+  }
+
+  .sha-cine-cert-wrap {
+    max-width: 380px;
+    margin-bottom: 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .sha-cine-section {
+    padding: 3.75rem 0 2.25rem;
+  }
+
+  .sha-cine-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.16em;
+    margin-bottom: 1.25rem;
+  }
+
+  .sha-cine-eyebrow-rule {
+    width: 24px;
+  }
+
+  .sha-cine-title-main {
+    font-size: 2.65rem;
+  }
+
+  .sha-cine-title-year {
+    font-size: 3rem;
+  }
+
+  .sha-cine-credit-row {
+    flex-direction: column;
+    gap: 1.15rem;
+  }
+
+  .sha-cine-credit-sep {
+    display: none;
+  }
+
+  .sha-cine-colophon {
+    font-size: 0.8125rem;
+    gap: 0.45rem;
+  }
+
+  .sha-cine-trophy-img {
+    height: 360px;
+  }
+
+  .sha-cine-spotlight-beam {
+    width: 260px;
+    height: 390px;
+  }
+
+  .sha-cine-floor-shadow {
+    width: 170px;
+    height: 20px;
+  }
+
+  .sha-cine-horizon {
+    margin: 1.5rem 0 1.25rem;
+  }
+
+  .sha-cine-credential {
+    row-gap: 0.75rem;
+  }
+
+  .sha-cine-cert-wrap {
+    max-width: 330px;
+    margin-bottom: 0;
+  }
+
+  .sha-cine-action {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .sha-cine-cta {
+    width: 100%;
+    padding: 0.72rem 1.4rem;
+  }
+
+  .sha-cine-action-note {
+    text-align: center;
+  }
+}
+
 
 
