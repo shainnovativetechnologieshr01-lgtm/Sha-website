@@ -2721,6 +2721,16 @@
   .sha-dip-identity {
     flex: none;
     width: 100%;
+    gap: 0.7rem;
+  }
+
+  .sha-dip-emblem-wrap {
+    padding-right: 0.7rem;
+  }
+
+  .sha-dip-emblem-img {
+    height: 42px;
+    max-width: 38px;
   }
 
   .sha-dip-reg-num {

@@ -11970,23 +11970,27 @@ section[id],
 
 .sha-dip-identity {
   display: flex;
-  align-items: flex-start;
-  gap: var(--space-3, 0.75rem);
+  align-items: center;
+  gap: 0.85rem;
   min-width: 0;
   flex: 1 1 auto;
 }
 
-.sha-dip-icon-box {
-  width: 42px;
-  height: 42px;
-  border-radius: var(--radius-lg, 12px);
-  background: linear-gradient(135deg, #EDE9FE 0%, #EFF6FF 100%);
-  border: 1px solid #DDD6FE;
-  color: #6D28D9;
+.sha-dip-emblem-wrap {
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  padding-right: 0.85rem;
+  border-right: 1px solid var(--color-border, #E2E8F0);
+}
+
+.sha-dip-emblem-img {
+  display: block;
+  width: auto;
+  height: 48px;
+  max-width: 44px;
+  object-fit: contain;
 }
 
 .sha-dip-title-group {
